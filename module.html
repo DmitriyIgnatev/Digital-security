@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CyberTech — Модуль 1</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body data-page="module">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">
+          <img src="assets/images/logo.png" alt="Логотип CyberTech" />
+          <span>CyberTech</span>
+        </a>
+        <nav class="site-nav" aria-label="Основная навигация">
+          <a class="nav-link active" href="modules.html">Модули</a>
+          <a class="nav-link" href="documentation.html">Документация</a>
+          <a class="profile-button" href="login.html" aria-label="Профиль" data-profile-link>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 13a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z"></path>
+              <path d="M5 20a7 7 0 0 1 14 0"></path>
+              <path d="M18.5 17.5 21 20"></path>
+            </svg>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="site-main inner-page module-detail-page">
+      <section class="section module-hero-section">
+        <div class="container">
+          <div class="page-header-row page-header-row--module">
+            <h1>Модуль 1. Цифровая безопасность</h1>
+            <a class="back-home" href="index.html">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m13 7-5 5 5 5"></path>
+                <path d="m18 7-5 5 5 5"></path>
+              </svg>
+              <span>На главную</span>
+            </a>
+          </div>
+
+          <div class="module-hero-layout">
+            <aside class="sidebar-panel lesson-sidebar" aria-label="Уроки модуля">
+              <button class="sidebar-chip active" type="button" data-target="module-overview">Введение</button>
+              <button class="sidebar-chip" type="button" data-target="lesson-threats">Основные угрозы</button>
+              <button class="sidebar-chip" type="button" data-target="lesson-threats">Фишинг</button>
+              <button class="sidebar-chip" type="button" data-target="lesson-infographics">Пароли</button>
+              <button class="sidebar-chip" type="button" data-target="lesson-infographics">Приватность</button>
+              <button class="sidebar-chip" type="button" data-target="lesson-infographics">Соцсети</button>
+              <button class="sidebar-chip" type="button" data-target="lesson-infographics">Общение</button>
+              <button class="sidebar-chip" type="button" data-target="lesson-threats">Цифровой след</button>
+              <button class="sidebar-chip" type="button" data-target="lesson-quiz">Тестирование</button>
+            </aside>
+
+            <div class="module-hero-content" id="module-overview">
+              <h2>Освойте навыки защиты данных и безопасного поведения в сети</h2>
+              <div class="module-hero-image">
+                <img src="assets/images/hero-security.png" alt="Иллюстрация цифровой безопасности" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section module-content-section">
+        <div class="container module-content">
+          <section class="content-copy" id="lesson-intro">
+            <h3>Что такое цифровая безопасность?</h3>
+            <p>
+              Цифровая безопасность — это система знаний, умений и практик, направленных на защиту информации,
+              устройств и пользователей в цифровой среде.
+            </p>
+            <p>
+              В современном мире человек ежедневно взаимодействует с интернетом: использует социальные сети,
+              онлайн-банкинг, образовательные платформы и мессенджеры. При этом возрастает риск столкновения с
+              киберугрозами.
+            </p>
+          </section>
+
+          <section class="info-panel" id="lesson-threats">
+            <h4>🔍 Основные виды угроз:</h4>
+            <ul>
+              <li>фишинг (поддельные сайты и письма)</li>
+              <li>вредоносное программное обеспечение</li>
+              <li>утечка персональных данных</li>
+              <li>социальная инженерия (манипуляции пользователем)</li>
+            </ul>
+
+            <h4>👤 Цифровой след</h4>
+            <p>Каждое действие пользователя в сети оставляет след:</p>
+            <ul>
+              <li>поисковые запросы</li>
+              <li>публикации</li>
+              <li>лайки и комментарии</li>
+              <li>геолокация</li>
+            </ul>
+            <p>Этот след может использоваться как в полезных, так и в опасных целях.</p>
+          </section>
+
+          <section class="infographics-section" id="lesson-infographics" aria-label="Инфографика">
+            <article class="infographic-card"><span>Инфографика</span></article>
+            <article class="infographic-card"><span>Инфографика</span></article>
+            <article class="infographic-card"><span>Инфографика</span></article>
+            <article class="infographic-card"><span>Инфографика</span></article>
+          </section>
+
+          <section class="quiz-section quiz-section--module" id="lesson-quiz">
+            <div class="quiz-layout">
+              <article class="quiz-intro-card">
+                <h2>Тестирование</h2>
+                <p>Несколько вопросов, чтобы узнать каков ваш уровень цифровой безопасности</p>
+                <div class="quiz-badges">
+                  <span class="quiz-badge">10 вопросов</span>
+                  <span class="quiz-badge">~5-7 минут</span>
+                </div>
+              </article>
+
+              <article class="quiz-card" data-quiz-id="module">
+                <p class="quiz-question" data-quiz-question></p>
+                <div class="quiz-options" data-quiz-options></div>
+                <div data-quiz-result></div>
+                <div class="quiz-nav">
+                  <button class="button button-quiz button-rounded" type="button" data-quiz-prev>Назад</button>
+                  <span class="quiz-progress" data-quiz-progress></span>
+                  <button class="button button-quiz button-rounded" type="button" data-quiz-next>Вперед</button>
+                </div>
+              </article>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <a class="brand footer-brand" href="index.html">
+            <img src="assets/images/logo.png" alt="Логотип CyberTech" />
+            <span>CyberTech</span>
+          </a>
+
+          <div class="footer-col">
+            <h3>Модули</h3>
+            <a href="modules.html">HTML</a>
+            <a href="modules.html">CSS</a>
+            <a href="modules.html">JavaScript</a>
+          </div>
+
+          <div class="footer-col">
+            <h3>Документация</h3>
+            <a href="documentation.html">Написать в telegram</a>
+            <a href="mailto:support@cybercode.ru">support@cybercode.ru</a>
+          </div>
+
+          <div class="footer-col">
+            <h3>Контакты</h3>
+            <a href="documentation.html">Написать в telegram</a>
+            <a href="mailto:support@cybercode.ru">support@cybercode.ru</a>
+          </div>
+        </div>
+
+        <p class="footer-copy">«CyberTech» Все права защищены / 2026</p>
+      </div>
+    </footer>
+
+    <button class="scroll-top is-hidden" type="button" aria-label="Наверх" data-scroll-top>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="m6 14 6-6 6 6"></path>
+      </svg>
+    </button>
+  </body>
+</html>

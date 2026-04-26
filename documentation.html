@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CyberTech — Документация</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body data-page="docs">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">
+          <img src="assets/images/logo.png" alt="Логотип CyberTech" />
+          <span>CyberTech</span>
+        </a>
+        <nav class="site-nav" aria-label="Основная навигация">
+          <a class="nav-link" href="modules.html">Модули</a>
+          <a class="nav-link active" href="documentation.html">Документация</a>
+          <a class="profile-button" href="login.html" aria-label="Профиль" data-profile-link>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 13a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z"></path>
+              <path d="M5 20a7 7 0 0 1 14 0"></path>
+              <path d="M18.5 17.5 21 20"></path>
+            </svg>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="site-main inner-page">
+      <section class="section">
+        <div class="container">
+          <div class="page-header-row">
+            <h1>Документация</h1>
+            <a class="back-home" href="index.html">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m13 7-5 5 5 5"></path>
+                <path d="m18 7-5 5 5 5"></path>
+              </svg>
+              <span>На главную</span>
+            </a>
+          </div>
+
+          <div class="catalog-layout">
+            <aside class="sidebar-panel" data-filter-group="docs" aria-label="Разделы документации">
+              <button class="sidebar-chip active" type="button" data-category="Все документы">Все документы</button>
+              <button class="sidebar-chip" type="button" data-category="Фишинг">Фишинг</button>
+              <button class="sidebar-chip" type="button" data-category="Пароли">Пароли</button>
+              <button class="sidebar-chip" type="button" data-category="Кибербуллинг">Кибербуллинг</button>
+              <button class="sidebar-chip" type="button" data-category="Соцсети">Соцсети</button>
+              <button class="sidebar-chip" type="button" data-category="Устройства">Устройства</button>
+              <button class="sidebar-chip" type="button" data-category="Приватность">Приватность</button>
+              <button class="sidebar-chip" type="button" data-category="Экстренные меры">Экстренные меры</button>
+            </aside>
+
+            <div class="catalog-main">
+              <form class="search-row" data-search-form="docs">
+                <label class="search-field">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="#b1bcc7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="11" cy="11" r="7"></circle>
+                    <path d="m20 20-3.5-3.5"></path>
+                  </svg>
+                  <input type="search" placeholder="Введите текст" data-search-input="docs" />
+                </label>
+                <button class="button button-secondary" type="submit">Найти</button>
+              </form>
+
+              <div class="doc-list" data-docs-list></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <a class="brand footer-brand" href="index.html">
+            <img src="assets/images/logo.png" alt="Логотип CyberTech" />
+            <span>CyberTech</span>
+          </a>
+
+          <div class="footer-col">
+            <h3>Модули</h3>
+            <a href="modules.html">HTML</a>
+            <a href="modules.html">CSS</a>
+            <a href="modules.html">JavaScript</a>
+          </div>
+
+          <div class="footer-col">
+            <h3>Документация</h3>
+            <a href="documentation.html">Написать в telegram</a>
+            <a href="mailto:support@cybercode.ru">support@cybercode.ru</a>
+          </div>
+
+          <div class="footer-col">
+            <h3>Контакты</h3>
+            <a href="documentation.html">Написать в telegram</a>
+            <a href="mailto:support@cybercode.ru">support@cybercode.ru</a>
+          </div>
+        </div>
+
+        <p class="footer-copy">«CyberTech» Все права защищены / 2026</p>
+      </div>
+    </footer>
+
+    <button class="scroll-top is-hidden" type="button" aria-label="Наверх" data-scroll-top>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="m6 14 6-6 6 6"></path>
+      </svg>
+    </button>
+  </body>
+</html>

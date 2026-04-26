@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CyberTech — Вход в профиль</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body class="auth-page">
+    <main class="auth-main">
+      <section class="auth-card" aria-labelledby="login-title">
+        <h1 class="auth-title" id="login-title">Вход в профиль</h1>
+
+        <div class="auth-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 12a4.5 4.5 0 1 0-4.5-4.5A4.5 4.5 0 0 0 12 12Zm0 2.25c-4.09 0-7.5 2.78-7.5 6.19V21h15v-.56c0-3.41-3.41-6.19-7.5-6.19Z"></path>
+          </svg>
+        </div>
+
+        <form class="auth-form" data-login-form>
+          <label class="auth-field">
+            <span>Логин:</span>
+            <input type="text" placeholder="Введите текст" name="login" data-login-input />
+          </label>
+
+          <label class="auth-field">
+            <span>Пароль</span>
+            <input type="password" placeholder="Введите текст" name="password" data-password-input />
+          </label>
+
+          <button class="button button-primary auth-submit" type="submit">Войти</button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>

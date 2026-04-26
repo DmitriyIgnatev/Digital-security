@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CyberTech — Профиль</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body data-page="profile" data-requires-auth>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">
+          <img src="assets/images/logo.png" alt="Логотип CyberTech" />
+          <span>CyberTech</span>
+        </a>
+        <nav class="site-nav" aria-label="Основная навигация">
+          <a class="nav-link" href="modules.html">Модули</a>
+          <a class="nav-link" href="documentation.html">Документация</a>
+          <a class="profile-button" href="profile.html" aria-label="Профиль" data-profile-link>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 13a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z"></path>
+              <path d="M5 20a7 7 0 0 1 14 0"></path>
+              <path d="M18.5 17.5 21 20"></path>
+            </svg>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="site-main profile-page" data-profile-page>
+      <div class="container profile-shell">
+        <h1 class="profile-title">Профиль</h1>
+
+        <div class="profile-stack">
+          <section class="profile-card">
+            <div class="profile-card-head">
+              <h2>Основная информация</h2>
+              <button class="profile-edit" type="button">Редактировать</button>
+            </div>
+            <div class="profile-card-body profile-card-body--accent">
+              <div class="profile-lines">
+                <p data-profile-name>Имя</p>
+                <p data-profile-surname>Фамилия</p>
+              </div>
+              <div class="profile-avatar" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 12a4.5 4.5 0 1 0-4.5-4.5A4.5 4.5 0 0 0 12 12Zm0 2.25c-4.09 0-7.5 2.78-7.5 6.19V21h15v-.56c0-3.41-3.41-6.19-7.5-6.19Z"></path>
+                </svg>
+              </div>
+            </div>
+          </section>
+
+          <section class="profile-card">
+            <div class="profile-card-head">
+              <h2>Данные для входа</h2>
+              <button class="profile-edit" type="button">Редактировать</button>
+            </div>
+            <div class="profile-card-body profile-card-body--compact">
+              <div class="profile-lines">
+                <p data-profile-phone>Номер телефона</p>
+                <p data-profile-email>Email</p>
+                <p>Пароль</p>
+              </div>
+            </div>
+          </section>
+
+          <section class="profile-card">
+            <div class="profile-card-head">
+              <h2>Настройки материала</h2>
+              <button class="profile-edit" type="button">Редактировать</button>
+            </div>
+            <div class="profile-card-body profile-card-body--compact">
+              <div class="profile-lines">
+                <p>Добавить</p>
+                <p>Редактировать</p>
+                <p>Удалить</p>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

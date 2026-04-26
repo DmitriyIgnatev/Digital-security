@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CyberTech — Цифровая безопасность</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body data-page="home">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">
+          <img src="assets/images/logo.png" alt="Логотип CyberTech" />
+          <span>CyberTech</span>
+        </a>
+        <nav class="site-nav" aria-label="Основная навигация">
+          <a class="nav-link" href="modules.html">Модули</a>
+          <a class="nav-link" href="documentation.html">Документация</a>
+          <a class="profile-button" href="login.html" aria-label="Профиль" data-profile-link>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 13a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z"></path>
+              <path d="M5 20a7 7 0 0 1 14 0"></path>
+              <path d="M18.5 17.5 21 20"></path>
+            </svg>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="site-main">
+      <section class="home-hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <h1>Цифровая<br />безопасность —<br />это важно</h1>
+            <p>
+              В нашем учебно-методическом комплексе — понятные инструкции, реальные кейсы и проверенные советы,
+              которые помогут защитить себя и близких в сети.
+            </p>
+            <p>
+              Проверьте, какие аспекты цифровой безопасности стоит изучить подробнее: пройдите тест за 5 минут.
+            </p>
+          </div>
+          <div class="hero-visual">
+            <img src="assets/images/hero-learning.png" alt="Иллюстрация цифрового обучения" />
+          </div>
+        </div>
+
+        <a class="hero-scroll" href="#home-quiz">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m7 9 5 6 5-6"></path>
+            <path d="m7 3 5 6 5-6" transform="translate(0 6)"></path>
+          </svg>
+          <span>Тестирование</span>
+        </a>
+      </section>
+
+      <section class="section" id="home-quiz">
+        <div class="container quiz-layout">
+          <article class="quiz-intro-card">
+            <h2>Тестирование</h2>
+            <p>Несколько вопросов, чтобы узнать каков ваш уровень цифровой безопасности</p>
+            <div class="quiz-badges">
+              <span class="quiz-badge">10 вопросов</span>
+              <span class="quiz-badge">~5-7 минут</span>
+            </div>
+          </article>
+
+          <article class="quiz-card" data-quiz-id="home">
+            <p class="quiz-question" data-quiz-question></p>
+            <div class="quiz-options" data-quiz-options></div>
+            <div data-quiz-result></div>
+            <div class="quiz-nav">
+              <button class="button button-quiz button-rounded" type="button" data-quiz-prev>Назад</button>
+              <span class="quiz-progress" data-quiz-progress></span>
+              <button class="button button-quiz button-rounded" type="button" data-quiz-next>Вперед</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="rules-section">
+        <div class="container">
+          <h2>Правила цифровой безопасности</h2>
+
+          <article class="feature-guide-card">
+            <div class="feature-guide-copy">
+              <h3>Гайд: как распознать кибербуллинг и защитить себя</h3>
+              <p>
+                Разбираем основные признаки травли в интернете, безопасные способы реагирования и инструменты
+                поддержки, если неприятная ситуация уже произошла.
+              </p>
+              <p>
+                Материал подойдет школьникам, студентам и родителям: в нем собраны простые шаги, которые помогают
+                сохранять спокойствие и контроль над своими цифровыми границами.
+              </p>
+              <a class="button button-primary button-rounded" href="module.html">Перейти</a>
+            </div>
+            <div class="feature-guide-media">
+              <img src="assets/images/guide-cyberbullying.png" alt="Иллюстрация кибербуллинга" />
+            </div>
+          </article>
+
+          <div class="guide-grid">
+            <article class="guide-card">
+              <img src="assets/images/guide-cyberbullying.png" alt="Карточка о кибербуллинге" />
+              <h3>Как сохранить контроль над личными данными</h3>
+              <p>
+                Пошаговый набор действий: настройка приватности, контроль разрешений приложений и проверка цифрового
+                следа.
+              </p>
+              <a class="button button-primary" href="module.html">Применить</a>
+            </article>
+
+            <article class="guide-card">
+              <img src="assets/images/guide-cyberbullying.png" alt="Карточка о цифровой безопасности" />
+              <h3>Что делать, если вас торопят и пугают в сети</h3>
+              <p>
+                Разбираем приемы социальной инженерии, эмоционального давления и методы, которые помогают вовремя
+                остановиться.
+              </p>
+              <a class="button button-primary" href="module.html">Применить</a>
+            </article>
+
+            <article class="guide-card">
+              <img src="assets/images/guide-cyberbullying.png" alt="Карточка с рекомендациями" />
+              <h3>Безопасное общение в мессенджерах и соцсетях</h3>
+              <p>
+                Краткий набор правил, который снижает риски утечки информации, взлома аккаунтов и общения с мошенниками.
+              </p>
+              <a class="button button-primary" href="module.html">Применить</a>
+            </article>
+          </div>
+
+          <div class="section-cta">
+            <a class="button button-primary button-rounded" href="modules.html">Перейти</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <a class="brand footer-brand" href="index.html">
+            <img src="assets/images/logo.png" alt="Логотип CyberTech" />
+            <span>CyberTech</span>
+          </a>
+
+          <div class="footer-col">
+            <h3>Модули</h3>
+            <a href="modules.html">HTML</a>
+            <a href="modules.html">CSS</a>
+            <a href="modules.html">JavaScript</a>
+          </div>
+
+          <div class="footer-col">
+            <h3>Документация</h3>
+            <a href="documentation.html">Написать в telegram</a>
+            <a href="mailto:support@cybercode.ru">support@cybercode.ru</a>
+          </div>
+
+          <div class="footer-col">
+            <h3>Контакты</h3>
+            <a href="documentation.html">Написать в telegram</a>
+            <a href="mailto:support@cybercode.ru">support@cybercode.ru</a>
+          </div>
+        </div>
+
+        <p class="footer-copy">«CyberTech» Все права защищены / 2026</p>
+      </div>
+    </footer>
+
+    <button class="scroll-top is-hidden" type="button" aria-label="Наверх" data-scroll-top>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="m6 14 6-6 6 6"></path>
+      </svg>
+    </button>
+  </body>
+</html>
